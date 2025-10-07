@@ -112,40 +112,8 @@ import org.springframework.security.web.util.matcher.MediaTypeRequestMatcher;
                     .scope("write")
                     .build();
 
-        /*    RegisteredClient oidcClient = RegisteredClient.withId(UUID.randomUUID().toString())
-                    .clientId("oidc-client")
-                    .clientSecret("{noop}1234567890")
-                    .clientAuthenticationMethod(ClientAuthenticationMethod.CLIENT_SECRET_BASIC)
-                    .authorizationGrantType(AuthorizationGrantType.AUTHORIZATION_CODE)
-                    .authorizationGrantType(AuthorizationGrantType.REFRESH_TOKEN)
-                    //.redirectUri("http://127.0.0.1:8080/login/oauth2/code/oauth-client")   rutas para cliente creado
-                    //.redirectUri("http://127.0.0.1:8080/authorized")
-                    .redirectUri("https://oauthdebugger.com/debug")        //ruta para cliente inicia. Default
-                    .postLogoutRedirectUri("http://127.0.0.1:8080")
-                    .scope(OidcScopes.OPENID)
-                    .scope(OidcScopes.PROFILE)
-                    .scope("read")
-                    .scope("write")
-                    .build();
-         */
-
             return new InMemoryRegisteredClientRepository(oidcClient);
         }
-
-      /*  @Bean
-        public JWKSource<SecurityContext> jwkSource() {
-            KeyPair keyPair = generateRsaKey();
-            RSAPublicKey publicKey = (RSAPublicKey) keyPair.getPublic();
-            RSAPrivateKey privateKey = (RSAPrivateKey) keyPair.getPrivate();
-
-            RSAKey rsaKey = new RSAKey.Builder(publicKey)
-                    .privateKey(privateKey)
-                    //.keyID(UUID.randomUUID().toString())
-                    .keyID("86ebebc3-8a47-48c6-85d7-378196ca5409")
-                    .build();
-            JWKSet jwkSet = new JWKSet(rsaKey);
-            return new ImmutableJWKSet<>(jwkSet);
-        }*/
 
         @Bean
         public JWKSource<SecurityContext> jwkSource() {
