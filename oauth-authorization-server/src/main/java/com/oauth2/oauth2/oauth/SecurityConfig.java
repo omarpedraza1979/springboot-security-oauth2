@@ -145,6 +145,7 @@ import org.springframework.security.web.util.matcher.MediaTypeRequestMatcher;
             return OAuth2AuthorizationServerConfiguration.jwtDecoder(jwkSource);
         }
 
+        //Se Encapsulan las configuraciones del servidor de autorizacion
         @Bean
         public AuthorizationServerSettings authorizationServerSettings() {
             return AuthorizationServerSettings.builder().build();
