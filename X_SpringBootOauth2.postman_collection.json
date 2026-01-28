@@ -1,0 +1,111 @@
+{
+  "info": {
+    "_postman_id": "03429d1f-724a-4991-851e-8149f0ef989b",
+    "name": "X_SpringBootOauth2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "14420097"
+  },
+  "item": [
+    {
+      "name": "PostOauth2_AuthCode",
+      "request": {
+        "auth": {
+          "type": "basic",
+          "basic": [
+            {
+              "key": "password",
+              "value": "123456789",
+              "type": "string"
+            },
+            {
+              "key": "username",
+              "value": "oidc-client",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "code",
+              "value": "h3V2Z9v4Mv9cUORbMK7kk57vZEvu6B3YQTiRtBAFqvxJdTD9ocnj_x3sy5iXm99awmZn1GcjFqe1tya-XOCjEJxKdefkd38D1mvyWE1_hIaFNlQsEKnAS38AVo6EzCvN",
+              "type": "text",
+              "uuid": "d5f74be8-41ba-44f1-99ef-07c7f8673d69"
+            },
+            {
+              "key": "grant_type",
+              "value": "authorization_code",
+              "type": "text",
+              "uuid": "65fddd74-6250-4692-a818-ec6749e94772"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://oauthdebugger.com/debug",
+              "type": "text",
+              "uuid": "42dd98cd-42ec-4015-978f-f7ce7746c5e2"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:9000/oauth2/token",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "9000",
+          "path": [
+            "oauth2",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GetOauth2_Token",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiI4NmViZWJjMy04YTQ3LTQ4YzYtODVkNy0zNzgxOTZjYTU0MDkiLCJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJvbWFyIiwiYXVkIjoib2lkYy1jbGllbnQiLCJuYmYiOjE3NTk4ODI3NTAsInNjb3BlIjpbInJlYWQiXSwiaXNzIjoiaHR0cDovLzEyNy4wLjAuMTo5MDAwIiwiZXhwIjoxNzU5ODgzMDUwLCJpYXQiOjE3NTk4ODI3NTAsImp0aSI6IjcwOTlhOTRiLTJlNzEtNDYwZS04M2JmLWMyNTVmZDdmNDNjMiJ9.FquzNQ2S82ooFHDj1-t-IyO6aX6ttQl4vjubvECFHd-tyCtspyL-gE86mxpUbcr2FULM7k6qNq2i_P0lNNHGNpsF18cbGSe0lXYJbq0RpRPqVD1k5v31SJtdvxGaBwEaPvZaQ77lZYAnOeleJ9u8Bfr3pPzZEhEQSCxJPFzyd7U-tt1U_56tfaXd9mX4a61nGP-C-dctqyt2kc7tGoQXQNkSybQzgdwIadrxZUA0iZvlhEYPgIfeHY1QNsIsBEOxz9VLdp_YcrwtApYAgEux8S_PzDsSjE7Pg3mD9kP7IUJwhjTJwEz_RXfhpGVhpCKF0AiEOoG-uFTCETJN6-22Ng",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8081/api/user",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8081",
+          "path": [
+            "api",
+            "user"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
